@@ -1,8 +1,9 @@
-using UnityEngine;
+
 
 public class CanChase : Node
 {
     public Enemy enemy;
+
 
     public CanChase(Enemy enemy)
     {

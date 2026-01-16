@@ -1,8 +1,9 @@
-using UnityEngine;
+
 
 public class CanAttack : Node
 {
     public Enemy enemy;
+
 
     public CanAttack(Enemy enemy)
     {
@@ -11,6 +12,6 @@ public class CanAttack : Node
 
     public override NodeState Tick()
     {
-        return enemy.DistanceToPlayer() <= enemy.attackRange && enemy.IsAttackReady() ? NodeState.Success : NodeState.Failure;
+        return enemy.DistanceToPlayer() <= enemy.attackRange ? NodeState.Success : NodeState.Failure;
     }
 }

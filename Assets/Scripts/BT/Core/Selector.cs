@@ -11,7 +11,7 @@ public class Selector : Node
 
     public override NodeState Tick()
     {
-        foreach (Node child in children)
+        foreach (var child in children)
         {
             NodeState result = child.Tick();
 

@@ -1,8 +1,7 @@
-using UnityEngine;
-
 public class Chase : Node
 {
     public Enemy enemy;
+
 
     public Chase(Enemy enemy)
     {
